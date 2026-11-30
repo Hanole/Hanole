@@ -4,13 +4,6 @@ I'm a **frontend development student** from **Norway** who enjoys building small
 :hammer: - **Hobby projects** include [kunde-kompass](https://github.com/Hanole/kunde-kompass), [betalingsberedskap](https://github.com/Hanole/betalingsberedskap) and [CineMemo](https://github.com/Hanole/CineMemo). I'm also planning to build quiz apps, a Jeopardy-style game and similar projects.<br>
 :computer: - **Currently studying** Frontend-utvikling at **Gokstad Akademiet**, a 2-year vocational program focused on modern, responsive websites and apps. In my second year we work with **React**, **React Router**, **Zustand**, **Next.js** and **Payload CMS**, building complex, full-stack solutions where we also learn to pick up new tools on our own.<br>
 :octocat: - Open to collaborating with other students and developers.<br>
-:video_game: - Outside of coding I enjoy quizzes, reading, World of Warcraft and The Witcher 3. I play guitar and produce music in **Ableton Live**, and I'd like to explore game development in the future.
-
-
-
-# 💫 About Me:
-I'm a **frontend development student** from **Norway** who enjoys building small, complete web apps.<br><br>:telescope: - Currently working on **"Stay"**, a fictional bed & breakfast website project where we simulate a full product lifecycle.<br>:hammer: - **Hobby projects** include a **game showcase carousel** (**React, Vite, Supabase**) that lets friends vote on games from a RAWG collection.<br>:computer: - **Currently studying** Frontend-utvikling at **Gokstad Akademiet**, a 2-year vocational program focused on building modern, responsive websites and apps with **HTML**, **CSS**, **JavaScript** and **React**. It combines **UX/UI design** with practical coding and cross-disciplinary projects, where we work on real case assignments and build a portfolio to get ready for work as frontend developers.<br>:octocat: - Open to collaborating with other students and developers on web apps.<br>:video_game: - While I'm not coding, I'm reading, doing quizzes, or playing World of Warcraft, Hades and Baldur's Gate 3, and I'm exploring game development as a side project. 
-
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/shithead0787) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/olemagnusstallvik) [![Email](https://img.shields.io/badge/Email-6D4AFF?logo=protonmail&logoColor=white)](mailto:ole@hanole.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ole-magnus-stallvik-84939524b/)
